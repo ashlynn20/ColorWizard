@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: 66e1ec8af481e0b48b8c6966e9b5e28b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5868907945689560916
+    second: GreenDamage_0
+  - first:
+      213: 8254732105948050155
+    second: GreenDamage_1
+  - first:
+      213: 4787637530484859954
+    second: GreenDamage_2
+  - first:
+      213: 319184825990918385
+    second: GreenDamage_3
+  - first:
+      213: 7358601904246894131
+    second: GreenDamage_4
+  - first:
+      213: -4169621617853195765
+    second: GreenDamage_5
+  - first:
+      213: -2478195154860089415
+    second: GreenDamage_6
+  - first:
+      213: 9155368194099329465
+    second: GreenDamage_7
+  - first:
+      213: -6196369564475838779
+    second: GreenDamage_8
+  - first:
+      213: -3400965207869023485
+    second: GreenDamage_9
+  - first:
+      213: 3715074370769080890
+    second: GreenDamage_10
+  - first:
+      213: 1981329688021865699
+    second: GreenDamage_11
+  - first:
+      213: 261354127297186342
+    second: GreenDamage_12
+  - first:
+      213: -9121236978123009213
+    second: GreenDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GreenDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 28, y: 24}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -28, y: 24}
+        - {x: 0, y: 1}
+        - {x: 0, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8c4b571537d8ea0800000000000000
+      internalID: -5868907945689560916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 28, y: -24}
+        - {x: 0, y: 0}
+        - {x: 0, y: 0}
+        - {x: -29, y: -25}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: be2bb0b6d13be8270800000000000000
+      internalID: 8254732105948050155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 0}
+        - {x: 0, y: 0}
+        - {x: -13, y: 15}
+        - {x: -24, y: 28}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -28}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234e0edc7fa117240800000000000000
+      internalID: 4787637530484859954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 25, y: 28}
+        - {x: 0, y: 0}
+        - {x: 0, y: 0}
+        - {x: 13, y: -14}
+        - {x: 25, y: -28}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f032ea78e8fd6400800000000000000
+      internalID: 319184825990918385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: 25}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 25}
+        - {x: 0, y: 4}
+        - {x: 0, y: 4}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e2622c1710f1660800000000000000
+      internalID: 7358601904246894131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 23, y: -27}
+        - {x: 0, y: -4}
+        - {x: 0, y: -4}
+        - {x: -22, y: -26}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0a121cea378226c0800000000000000
+      internalID: -4169621617853195765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -4, y: 0}
+        - {x: -4, y: 0}
+        - {x: -26, y: 22}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -26, y: -22}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf587ef2aeab9dd0800000000000000
+      internalID: -2478195154860089415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 26, y: 22}
+        - {x: 4, y: 0}
+        - {x: 4, y: 0}
+        - {x: 26, y: -22}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b933358dd66e0f70800000000000000
+      internalID: 9155368194099329465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: 23}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 22}
+        - {x: -13, y: 5}
+        - {x: 0, y: -22}
+        - {x: 13, y: 5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce206cf5b2120aa0800000000000000
+      internalID: -6196369564475838779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: -23}
+        - {x: 11, y: -2}
+        - {x: 0, y: 22}
+        - {x: -11, y: -3}
+        - {x: -21, y: -23}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b118b99285dc0d0800000000000000
+      internalID: -3400965207869023485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -2, y: -11}
+        - {x: 22, y: 0}
+        - {x: -3, y: 11}
+        - {x: -24, y: 21}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -24, y: -21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3259d7f4789e8330800000000000000
+      internalID: 3715074370769080890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 24, y: 21}
+        - {x: 8, y: 13}
+        - {x: -20, y: 0}
+        - {x: 23, y: -22}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e49a7d8ad81f7b10800000000000000
+      internalID: 1981329688021865699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 29}
+        - {x: 7, y: 17}
+        - {x: 16, y: 3}
+        - {x: 25, y: 18}
+        - {x: 30, y: 25}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -29, y: 24}
+        - {x: -24, y: 16}
+        - {x: -16, y: 3}
+        - {x: -9, y: 15}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a812ea13480a300800000000000000
+      internalID: 261354127297186342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 27, y: -22}
+        - {x: 16, y: -2}
+        - {x: 0, y: -29}
+        - {x: -16, y: -2}
+        - {x: -28, y: -23}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34312d67b4bda6180800000000000000
+      internalID: -9121236978123009213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -2, y: -16}
+        - {x: -29, y: 0}
+        - {x: -2, y: 16}
+        - {x: -26, y: 31}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -30}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7965774e687ed774995f628a59894789
+      internalID: 988187653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 26, y: 30}
+        - {x: 15, y: 24}
+        - {x: 2, y: 16}
+        - {x: 15, y: 8}
+        - {x: 28, y: 0}
+        - {x: 16, y: -7}
+        - {x: 2, y: -16}
+        - {x: 17, y: -25}
+        - {x: 25, y: -29}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd8e9d9c6bd36004b9c490366ff8cd47
+      internalID: 1438911808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 876abd21439207442a87287a419a5162
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GreenDamage_0: -5868907945689560916
+      GreenDamage_1: 8254732105948050155
+      GreenDamage_10: 3715074370769080890
+      GreenDamage_11: 1981329688021865699
+      GreenDamage_12: 261354127297186342
+      GreenDamage_13: -9121236978123009213
+      GreenDamage_14: 988187653
+      GreenDamage_15: 1438911808
+      GreenDamage_2: 4787637530484859954
+      GreenDamage_3: 319184825990918385
+      GreenDamage_4: 7358601904246894131
+      GreenDamage_5: -4169621617853195765
+      GreenDamage_6: -2478195154860089415
+      GreenDamage_7: 9155368194099329465
+      GreenDamage_8: -6196369564475838779
+      GreenDamage_9: -3400965207869023485
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

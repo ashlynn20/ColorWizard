@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 375f37ecc3aacf446a9304f765645735
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6142267652351227248
+    second: RedGemSpriteSheet_0
+  - first:
+      213: 8156275992871886624
+    second: RedGemSpriteSheet_1
+  - first:
+      213: -989829898638456741
+    second: RedGemSpriteSheet_2
+  - first:
+      213: -2710562346510441647
+    second: RedGemSpriteSheet_3
+  - first:
+      213: -2102377843208841367
+    second: RedGemSpriteSheet_4
+  - first:
+      213: -1294338035522784571
+    second: RedGemSpriteSheet_5
+  - first:
+      213: -7170612859129231958
+    second: RedGemSpriteSheet_6
+  - first:
+      213: -5218329525929564206
+    second: RedGemSpriteSheet_7
+  - first:
+      213: -5276862504301322094
+    second: RedGemSpriteSheet_8
+  - first:
+      213: -4833242633201162327
+    second: RedGemSpriteSheet_9
+  - first:
+      213: 1031161097133260485
+    second: RedGemSpriteSheet_10
+  - first:
+      213: -7991393131308542924
+    second: RedGemSpriteSheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 133
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a8b320d1842caa0800000000000000
+      internalID: -6142267652351227248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 135
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fdc2d3dc9e03170800000000000000
+      internalID: 8156275992871886624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 135
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58089793fa6342f0800000000000000
+      internalID: -989829898638456741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 133
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15322b238e5226ad0800000000000000
+      internalID: -2710562346510441647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 69
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96792ef8d7ad2d2e0800000000000000
+      internalID: -2102377843208841367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 67
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c233651a66990ee0800000000000000
+      internalID: -1294338035522784571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 67
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa501cd989ddc7c90800000000000000
+      internalID: -7170612859129231958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 69
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7290ea1f4c497b0800000000000000
+      internalID: -5218329525929564206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 5
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290aa86a281d4c6b0800000000000000
+      internalID: -5276862504301322094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 7
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a765c6ce6fdcecb0800000000000000
+      internalID: -4833242633201162327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 7
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce74d4fd8b6f4e00800000000000000
+      internalID: 1031161097133260485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedGemSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 5
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4349bdb894ed81190800000000000000
+      internalID: -7991393131308542924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RedGemSpriteSheet_0: -6142267652351227248
+      RedGemSpriteSheet_1: 8156275992871886624
+      RedGemSpriteSheet_10: 1031161097133260485
+      RedGemSpriteSheet_11: -7991393131308542924
+      RedGemSpriteSheet_2: -989829898638456741
+      RedGemSpriteSheet_3: -2710562346510441647
+      RedGemSpriteSheet_4: -2102377843208841367
+      RedGemSpriteSheet_5: -1294338035522784571
+      RedGemSpriteSheet_6: -7170612859129231958
+      RedGemSpriteSheet_7: -5218329525929564206
+      RedGemSpriteSheet_8: -5276862504301322094
+      RedGemSpriteSheet_9: -4833242633201162327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

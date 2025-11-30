@@ -1,0 +1,617 @@
+fileFormatVersion: 2
+guid: 28dad812b136aff498da88dd5b1583c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5740147443444588431
+    second: RedDamage_0
+  - first:
+      213: -1126075437566891589
+    second: RedDamage_1
+  - first:
+      213: -3562365388855600949
+    second: RedDamage_2
+  - first:
+      213: 629550080356636780
+    second: RedDamage_3
+  - first:
+      213: -6117574798252494168
+    second: RedDamage_4
+  - first:
+      213: -8909939943869445505
+    second: RedDamage_5
+  - first:
+      213: -7211010614719938091
+    second: RedDamage_6
+  - first:
+      213: 4919297576924866899
+    second: RedDamage_7
+  - first:
+      213: 1366565774474614737
+    second: RedDamage_8
+  - first:
+      213: 1491693748632865937
+    second: RedDamage_9
+  - first:
+      213: -3370919745290714881
+    second: RedDamage_10
+  - first:
+      213: -8880681682041844837
+    second: RedDamage_11
+  - first:
+      213: -6778903200596182106
+    second: RedDamage_12
+  - first:
+      213: 5739567377284827101
+    second: RedDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -28, y: 25}
+        - {x: 0, y: -1}
+        - {x: 29, y: 26}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f91ecefa919af40800000000000000
+      internalID: 5740147443444588431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -32}
+        - {x: 32, y: -32}
+        - {x: 28, y: -24}
+        - {x: 0, y: 0}
+        - {x: -28, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb968811b506f50f0800000000000000
+      internalID: -1126075437566891589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -32}
+        - {x: -27, y: -32}
+        - {x: -1, y: 0}
+        - {x: -27, y: 32}
+        - {x: -32, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc89d159d8fef8ec0800000000000000
+      internalID: -3562365388855600949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 0}
+        - {x: 27, y: -31}
+        - {x: 32, y: -32}
+        - {x: 32, y: 32}
+        - {x: 27, y: 31}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68d9fb667c9cb800800000000000000
+      internalID: 629550080356636780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -22, y: 25}
+        - {x: 0, y: 4}
+        - {x: 22, y: 25}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2374f12220a1ba0800000000000000
+      internalID: -6117574798252494168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -23, y: -32}
+        - {x: 24, y: -32}
+        - {x: 22, y: -25}
+        - {x: 0, y: -4}
+        - {x: -22, y: -25}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a0993f3d8895480800000000000000
+      internalID: -8909939943869445505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -24}
+        - {x: -27, y: -23}
+        - {x: -4, y: 0}
+        - {x: -27, y: 23}
+        - {x: -32, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d10c0e2d085deb90800000000000000
+      internalID: -7211010614719938091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 4, y: 0}
+        - {x: 25, y: -21}
+        - {x: 32, y: -23}
+        - {x: 32, y: 24}
+        - {x: 25, y: 20}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359eb09251bd44440800000000000000
+      internalID: 4919297576924866899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -22, y: 24}
+        - {x: 0, y: -22}
+        - {x: 23, y: 26}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d714cdd45407f210800000000000000
+      internalID: 1366565774474614737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -24, y: -32}
+        - {x: 24, y: -32}
+        - {x: 21, y: -22}
+        - {x: 0, y: 22}
+        - {x: -21, y: -22}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ccee0af8f83b410800000000000000
+      internalID: 1491693748632865937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -24}
+        - {x: -24, y: -22}
+        - {x: 22, y: 0}
+        - {x: -24, y: 22}
+        - {x: -32, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0c89ff9561831d0800000000000000
+      internalID: -3370919745290714881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -20, y: 0}
+        - {x: 26, y: -21}
+        - {x: 32, y: -24}
+        - {x: 32, y: 24}
+        - {x: 26, y: 21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bc392ef0b71c480800000000000000
+      internalID: -8880681682041844837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -29, y: 25}
+        - {x: -16, y: 2}
+        - {x: 0, y: 29}
+        - {x: 16, y: 3}
+        - {x: 29, y: 25}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6abb4b9847f7ce1a0800000000000000
+      internalID: -6778903200596182106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -32}
+        - {x: 32, y: -32}
+        - {x: 30, y: -26}
+        - {x: 16, y: -4}
+        - {x: 0, y: -29}
+        - {x: -16, y: -3}
+        - {x: -30, y: -26}
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd78b7fbe1a07af40800000000000000
+      internalID: 5739567377284827101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -32, y: -32}
+        - {x: -25, y: -30}
+        - {x: -3, y: -16}
+        - {x: -29, y: 0}
+        - {x: -3, y: 16}
+        - {x: -25, y: 29}
+        - {x: -32, y: 32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0762b11d73d934d4b899e8b7122bb340
+      internalID: 1474667185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 3, y: 16}
+        - {x: 29, y: 0}
+        - {x: 3, y: -16}
+        - {x: 26, y: -29}
+        - {x: 32, y: -32}
+        - {x: 32, y: 32}
+        - {x: 26, y: 30}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90ae4d126cce5c49b123b43cc4060e5
+      internalID: -1260544635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fb2d7d18647c6364dbf558ccc163cbfa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      RedDamage_0: 5740147443444588431
+      RedDamage_1: -1126075437566891589
+      RedDamage_10: -3370919745290714881
+      RedDamage_11: -8880681682041844837
+      RedDamage_12: -6778903200596182106
+      RedDamage_13: 5739567377284827101
+      RedDamage_14: 1474667185
+      RedDamage_15: -1260544635
+      RedDamage_2: -3562365388855600949
+      RedDamage_3: 629550080356636780
+      RedDamage_4: -6117574798252494168
+      RedDamage_5: -8909939943869445505
+      RedDamage_6: -7211010614719938091
+      RedDamage_7: 4919297576924866899
+      RedDamage_8: 1366565774474614737
+      RedDamage_9: 1491693748632865937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

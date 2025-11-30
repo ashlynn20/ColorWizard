@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: 9efb5b9456d544e4e985da15571a7a94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5958060378389738207
+    second: YellowDamage_0
+  - first:
+      213: -3255478967140633354
+    second: YellowDamage_1
+  - first:
+      213: -8759128977894577808
+    second: YellowDamage_2
+  - first:
+      213: -920599226791151924
+    second: YellowDamage_3
+  - first:
+      213: -7640574656315142438
+    second: YellowDamage_4
+  - first:
+      213: 6703340917323752213
+    second: YellowDamage_5
+  - first:
+      213: 1407079160658139877
+    second: YellowDamage_6
+  - first:
+      213: 2378358650996639048
+    second: YellowDamage_7
+  - first:
+      213: -6014663429939196069
+    second: YellowDamage_8
+  - first:
+      213: -2541821319275478964
+    second: YellowDamage_9
+  - first:
+      213: 4658968439287358472
+    second: YellowDamage_10
+  - first:
+      213: -7039889504682371975
+    second: YellowDamage_11
+  - first:
+      213: -8588226252848695600
+    second: YellowDamage_12
+  - first:
+      213: 3523193037547513144
+    second: YellowDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YellowDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 27, y: 23}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -26, y: 22}
+        - {x: 0, y: 1}
+        - {x: 0, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d00cb27a7b05da0800000000000000
+      internalID: -5958060378389738207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 25, y: -23}
+        - {x: 0, y: -1}
+        - {x: 0, y: -1}
+        - {x: -26, y: -23}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4b3dda02732d2d0800000000000000
+      internalID: -3255478967140633354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: 0}
+        - {x: -1, y: 0}
+        - {x: -13, y: 14}
+        - {x: -22, y: 25}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -22, y: -25}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07963ca3a92517680800000000000000
+      internalID: -8759128977894577808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 22, y: 26}
+        - {x: 13, y: 15}
+        - {x: 1, y: 0}
+        - {x: 11, y: -13}
+        - {x: 23, y: -27}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc63d9a71ef5933f0800000000000000
+      internalID: -920599226791151924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: 24}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -20, y: 24}
+        - {x: 0, y: 6}
+        - {x: 0, y: 6}
+      tessellationDetail: 0
+      bones: []
+      spriteID: adecb72e4d937f590800000000000000
+      internalID: -7640574656315142438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: -26}
+        - {x: 0, y: -5}
+        - {x: 0, y: -5}
+        - {x: -22, y: -25}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5136c696c0d070d50800000000000000
+      internalID: 6703340917323752213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -6, y: 0}
+        - {x: -6, y: 0}
+        - {x: -25, y: 21}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -24, y: -19}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea12e5aa03f68310800000000000000
+      internalID: 1407079160658139877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 23, y: 19}
+        - {x: 6, y: 0}
+        - {x: 6, y: 0}
+        - {x: 23, y: -18}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 845c12d8790a10120800000000000000
+      internalID: 2378358650996639048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: 22}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 21}
+        - {x: -12, y: 4}
+        - {x: 0, y: -20}
+        - {x: 12, y: 5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f01fe3a7f978ca0800000000000000
+      internalID: -6014663429939196069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: -20}
+        - {x: 9, y: 2}
+        - {x: 0, y: 20}
+        - {x: -9, y: 2}
+        - {x: -20, y: -20}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40021e2af2a9bcd0800000000000000
+      internalID: -2541821319275478964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 1, y: -9}
+        - {x: 20, y: 0}
+        - {x: 1, y: 9}
+        - {x: -20, y: 20}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -19, y: -20}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804aa7b7c1bf7a040800000000000000
+      internalID: 4658968439287358472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 17, y: 17}
+        - {x: -18, y: 0}
+        - {x: -18, y: 0}
+        - {x: 18, y: -17}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974186f5bc94d4e90800000000000000
+      internalID: -7039889504682371975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 28}
+        - {x: 8, y: 16}
+        - {x: 16, y: 4}
+        - {x: 23, y: 15}
+        - {x: 28, y: 24}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -28, y: 23}
+        - {x: -22, y: 14}
+        - {x: -16, y: 4}
+        - {x: -9, y: 15}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6f444b9bd70d880800000000000000
+      internalID: -8588226252848695600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 29, y: -23}
+        - {x: 16, y: -4}
+        - {x: 0, y: -29}
+        - {x: -16, y: -4}
+        - {x: -29, y: -24}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8352626a665e4e030800000000000000
+      internalID: 3523193037547513144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -4, y: -16}
+        - {x: -28, y: 0}
+        - {x: -4, y: 16}
+        - {x: -23, y: 28}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -23, y: -28}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ad97f5475545346be7d52d5d42eb6e
+      internalID: -1269986439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YellowDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 25, y: 29}
+        - {x: 16, y: 24}
+        - {x: 4, y: 16}
+        - {x: 18, y: 7}
+        - {x: 29, y: 0}
+        - {x: 19, y: -6}
+        - {x: 4, y: -16}
+        - {x: 15, y: -23}
+        - {x: 25, y: -29}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f8edf66ea553149b91b5aaa4236e4e
+      internalID: -1439819330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e149f67334a5af24e81e30ef95cdb6ec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      YellowDamage_0: -5958060378389738207
+      YellowDamage_1: -3255478967140633354
+      YellowDamage_10: 4658968439287358472
+      YellowDamage_11: -7039889504682371975
+      YellowDamage_12: -8588226252848695600
+      YellowDamage_13: 3523193037547513144
+      YellowDamage_14: -1269986439
+      YellowDamage_15: -1439819330
+      YellowDamage_2: -8759128977894577808
+      YellowDamage_3: -920599226791151924
+      YellowDamage_4: -7640574656315142438
+      YellowDamage_5: 6703340917323752213
+      YellowDamage_6: 1407079160658139877
+      YellowDamage_7: 2378358650996639048
+      YellowDamage_8: -6014663429939196069
+      YellowDamage_9: -2541821319275478964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

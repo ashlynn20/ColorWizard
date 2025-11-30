@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: 9873a3230c64a7043bce2b351762e93b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4950744122641748632
+    second: VioletDamage_0
+  - first:
+      213: -2368337563887367239
+    second: VioletDamage_1
+  - first:
+      213: 842345502224602425
+    second: VioletDamage_2
+  - first:
+      213: 3691435824018425848
+    second: VioletDamage_3
+  - first:
+      213: -7187004775460666115
+    second: VioletDamage_4
+  - first:
+      213: 5539437220867774937
+    second: VioletDamage_5
+  - first:
+      213: 2192160357404028168
+    second: VioletDamage_6
+  - first:
+      213: -5955123025697038804
+    second: VioletDamage_7
+  - first:
+      213: -4634988088775479672
+    second: VioletDamage_8
+  - first:
+      213: 2507714211719069774
+    second: VioletDamage_9
+  - first:
+      213: -9181834182936683952
+    second: VioletDamage_10
+  - first:
+      213: 4094530329911496351
+    second: VioletDamage_11
+  - first:
+      213: -1453245992762758675
+    second: VioletDamage_12
+  - first:
+      213: 5716940218412501694
+    second: VioletDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VioletDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 26, y: 23}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -25, y: 22}
+        - {x: 0, y: 1}
+        - {x: 0, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86de51c537c6b4bb0800000000000000
+      internalID: -4950744122641748632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 24, y: -21}
+        - {x: 0, y: -1}
+        - {x: 0, y: -1}
+        - {x: -26, y: -22}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb874c9889f12fd0800000000000000
+      internalID: -2368337563887367239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: 0}
+        - {x: -1, y: 0}
+        - {x: -12, y: 14}
+        - {x: -24, y: 28}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -28}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935de3675cc90bb00800000000000000
+      internalID: 842345502224602425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 24, y: 27}
+        - {x: 13, y: 15}
+        - {x: 1, y: 0}
+        - {x: 12, y: -14}
+        - {x: 23, y: -27}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f705c9e25d9a3330800000000000000
+      internalID: 3691435824018425848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 23, y: 26}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -23, y: 26}
+        - {x: 0, y: 5}
+        - {x: 0, y: 5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: df481af2c31a24c90800000000000000
+      internalID: -7187004775460666115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: -24}
+        - {x: 0, y: -6}
+        - {x: 0, y: -6}
+        - {x: -21, y: -25}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9966d9dc800ec40800000000000000
+      internalID: 5539437220867774937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -5, y: 0}
+        - {x: -5, y: 0}
+        - {x: -25, y: 21}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -25, y: -21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80da2c10b3e1c6e10800000000000000
+      internalID: 2192160357404028168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 23, y: 20}
+        - {x: 5, y: 0}
+        - {x: 5, y: 0}
+        - {x: 23, y: -20}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e1493e8272b5da0800000000000000
+      internalID: -5955123025697038804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: 19}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -20, y: 19}
+        - {x: -11, y: 1}
+        - {x: 0, y: -20}
+        - {x: 11, y: 2}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88eee56f3e63dafb0800000000000000
+      internalID: -4634988088775479672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: -20}
+        - {x: 10, y: 0}
+        - {x: 0, y: 21}
+        - {x: -10, y: 0}
+        - {x: -20, y: -20}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40c6b30ac03dc220800000000000000
+      internalID: 2507714211719069774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: -10}
+        - {x: 20, y: 0}
+        - {x: -2, y: 11}
+        - {x: -19, y: 20}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -20, y: -20}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05a15834572939080800000000000000
+      internalID: -9181834182936683952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 22, y: 20}
+        - {x: -19, y: 0}
+        - {x: -19, y: 0}
+        - {x: 22, y: -20}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e007c24a1b2d830800000000000000
+      internalID: 4094530329911496351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 28}
+        - {x: 7, y: 17}
+        - {x: 16, y: 3}
+        - {x: 23, y: 15}
+        - {x: 29, y: 24}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -29, y: 24}
+        - {x: -24, y: 15}
+        - {x: -16, y: 3}
+        - {x: -8, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9ad1e187805dbe0800000000000000
+      internalID: -1453245992762758675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 29, y: -25}
+        - {x: 16, y: -3}
+        - {x: 0, y: -29}
+        - {x: -16, y: -3}
+        - {x: -29, y: -24}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba0f98c6d6a65f40800000000000000
+      internalID: 5716940218412501694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -16}
+        - {x: -28, y: 0}
+        - {x: -3, y: 16}
+        - {x: -24, y: 29}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -29}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00509894006b682418c19cce7882135c
+      internalID: 1971379082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VioletDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 26, y: 31}
+        - {x: 16, y: 24}
+        - {x: 3, y: 16}
+        - {x: 17, y: 8}
+        - {x: 28, y: 0}
+        - {x: 17, y: -7}
+        - {x: 3, y: -16}
+        - {x: 15, y: -23}
+        - {x: 24, y: -29}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04eaa69307788184ea5191358b3ea7d5
+      internalID: 1100323582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df27b51a83f387d41b45dae9b75fe9dd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VioletDamage_0: -4950744122641748632
+      VioletDamage_1: -2368337563887367239
+      VioletDamage_10: -9181834182936683952
+      VioletDamage_11: 4094530329911496351
+      VioletDamage_12: -1453245992762758675
+      VioletDamage_13: 5716940218412501694
+      VioletDamage_14: 1971379082
+      VioletDamage_15: 1100323582
+      VioletDamage_2: 842345502224602425
+      VioletDamage_3: 3691435824018425848
+      VioletDamage_4: -7187004775460666115
+      VioletDamage_5: 5539437220867774937
+      VioletDamage_6: 2192160357404028168
+      VioletDamage_7: -5955123025697038804
+      VioletDamage_8: -4634988088775479672
+      VioletDamage_9: 2507714211719069774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

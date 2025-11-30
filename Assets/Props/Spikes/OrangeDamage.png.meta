@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: 1e687b8862c2c9d44aa5f0528437ca0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7385517128042639538
+    second: OrangeDamage_0
+  - first:
+      213: -5779815956949689726
+    second: OrangeDamage_1
+  - first:
+      213: -1801167003570682961
+    second: OrangeDamage_2
+  - first:
+      213: -1970948974557475351
+    second: OrangeDamage_3
+  - first:
+      213: -8780641973148265285
+    second: OrangeDamage_4
+  - first:
+      213: 5074997190074084237
+    second: OrangeDamage_5
+  - first:
+      213: -8498695593703736391
+    second: OrangeDamage_6
+  - first:
+      213: 766644385494475454
+    second: OrangeDamage_7
+  - first:
+      213: 3436106463205141404
+    second: OrangeDamage_8
+  - first:
+      213: -5538442935799903837
+    second: OrangeDamage_9
+  - first:
+      213: -5962965286584591656
+    second: OrangeDamage_10
+  - first:
+      213: 2023966694457694406
+    second: OrangeDamage_11
+  - first:
+      213: -426906177199406843
+    second: OrangeDamage_12
+  - first:
+      213: 8203234855907632601
+    second: OrangeDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OrangeDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 26, y: 24}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -27, y: 24}
+        - {x: 0, y: 1}
+        - {x: 0, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b07b83a2b0ae7660800000000000000
+      internalID: 7385517128042639538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 28, y: -24}
+        - {x: 0, y: -1}
+        - {x: 0, y: -1}
+        - {x: -28, y: -24}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a11ea8208f9cfa0800000000000000
+      internalID: -5779815956949689726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: -1}
+        - {x: -1, y: -1}
+        - {x: -12, y: 14}
+        - {x: -23, y: 27}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -29}
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3c30b3728f007e0800000000000000
+      internalID: -1801167003570682961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 23, y: 27}
+        - {x: 1, y: 0}
+        - {x: 1, y: 0}
+        - {x: 13, y: -14}
+        - {x: 24, y: -27}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edc415a958c5a4e0800000000000000
+      internalID: -1970948974557475351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 22, y: 27}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 26}
+        - {x: 0, y: 5}
+        - {x: 0, y: 5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4dc92b5a4e42680800000000000000
+      internalID: -8780641973148265285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: -25}
+        - {x: 0, y: -5}
+        - {x: 0, y: -5}
+        - {x: -21, y: -25}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ba87e4e030e6640800000000000000
+      internalID: 5074997190074084237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -5, y: 0}
+        - {x: -5, y: 0}
+        - {x: -25, y: 21}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -25, y: -20}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb7c13b2619e0a80800000000000000
+      internalID: -8498695593703736391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 25, y: 21}
+        - {x: 5, y: 0}
+        - {x: 5, y: 0}
+        - {x: 25, y: -21}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2227ab10ba3aa00800000000000000
+      internalID: 766644385494475454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 20, y: 20}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -20, y: 20}
+        - {x: -11, y: 2}
+        - {x: 0, y: -21}
+        - {x: 11, y: 2}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b24cd7f908faf20800000000000000
+      internalID: 3436106463205141404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: -22}
+        - {x: 11, y: -1}
+        - {x: 0, y: 21}
+        - {x: -11, y: -1}
+        - {x: -21, y: -22}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a900ea6e7f7323b0800000000000000
+      internalID: -5538442935799903837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -12}
+        - {x: 21, y: 0}
+        - {x: -3, y: 12}
+        - {x: -21, y: 20}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -22, y: -21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dad32d3aaa4f3da0800000000000000
+      internalID: -5962965286584591656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 20, y: 19}
+        - {x: -19, y: 0}
+        - {x: -19, y: 0}
+        - {x: 21, y: -20}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c85f543cf2961c10800000000000000
+      internalID: 2023966694457694406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 29}
+        - {x: 8, y: 17}
+        - {x: 16, y: 3}
+        - {x: 24, y: 16}
+        - {x: 29, y: 25}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -29, y: 25}
+        - {x: -24, y: 16}
+        - {x: -16, y: 3}
+        - {x: -7, y: 18}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5010c9bf713531af0800000000000000
+      internalID: -426906177199406843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 29, y: -26}
+        - {x: 16, y: -3}
+        - {x: 0, y: -29}
+        - {x: -16, y: -3}
+        - {x: -30, y: -26}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d52a7b83aeb7d170800000000000000
+      internalID: 8203234855907632601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -4, y: -16}
+        - {x: -29, y: 0}
+        - {x: -4, y: 16}
+        - {x: -25, y: 29}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -26, y: -30}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7522ca0e7d50c654e850b4ae4ff4d54d
+      internalID: -810702994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrangeDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 24, y: 28}
+        - {x: 16, y: 23}
+        - {x: 4, y: 16}
+        - {x: 17, y: 8}
+        - {x: 29, y: 0}
+        - {x: 19, y: -6}
+        - {x: 3, y: -16}
+        - {x: 14, y: -23}
+        - {x: 25, y: -29}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfc1748763c06a458e82a79c89b391e
+      internalID: -476459145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d02e1e5c06501e146910efc6fa2eba2d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      OrangeDamage_0: 7385517128042639538
+      OrangeDamage_1: -5779815956949689726
+      OrangeDamage_10: -5962965286584591656
+      OrangeDamage_11: 2023966694457694406
+      OrangeDamage_12: -426906177199406843
+      OrangeDamage_13: 8203234855907632601
+      OrangeDamage_14: -810702994
+      OrangeDamage_15: -476459145
+      OrangeDamage_2: -1801167003570682961
+      OrangeDamage_3: -1970948974557475351
+      OrangeDamage_4: -8780641973148265285
+      OrangeDamage_5: 5074997190074084237
+      OrangeDamage_6: -8498695593703736391
+      OrangeDamage_7: 766644385494475454
+      OrangeDamage_8: 3436106463205141404
+      OrangeDamage_9: -5538442935799903837
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

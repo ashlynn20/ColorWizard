@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: ee77d7f1a9f52e34896ae4df08a03dc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6042226371930367346
+    second: IndigoDamage_0
+  - first:
+      213: -55732142674543341
+    second: IndigoDamage_1
+  - first:
+      213: -9111056005850288090
+    second: IndigoDamage_2
+  - first:
+      213: -6410624733532672496
+    second: IndigoDamage_3
+  - first:
+      213: -718527534378123549
+    second: IndigoDamage_4
+  - first:
+      213: -7368998910308299304
+    second: IndigoDamage_5
+  - first:
+      213: -3113011041377100621
+    second: IndigoDamage_6
+  - first:
+      213: 9220189030736803590
+    second: IndigoDamage_7
+  - first:
+      213: -783697985400644758
+    second: IndigoDamage_8
+  - first:
+      213: -541625140924165229
+    second: IndigoDamage_9
+  - first:
+      213: -6379480264102256256
+    second: IndigoDamage_10
+  - first:
+      213: -905907991525247212
+    second: IndigoDamage_11
+  - first:
+      213: -8769575073060030402
+    second: IndigoDamage_12
+  - first:
+      213: 1517729607363857532
+    second: IndigoDamage_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IndigoDamage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 28, y: 24}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -27, y: 24}
+        - {x: 0, y: 1}
+        - {x: 0, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8ad798b023b52ca0800000000000000
+      internalID: -6042226371930367346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 28, y: -25}
+        - {x: 0, y: -1}
+        - {x: 0, y: -1}
+        - {x: -29, y: -25}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31dff4959eff93ff0800000000000000
+      internalID: -55732142674543341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: 0}
+        - {x: -1, y: 0}
+        - {x: -14, y: 16}
+        - {x: -25, y: 30}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -29}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 620ba9ac5d60f8180800000000000000
+      internalID: -9111056005850288090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 24, y: 28}
+        - {x: 1, y: 0}
+        - {x: 1, y: 0}
+        - {x: 12, y: -14}
+        - {x: 25, y: -29}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ea37115c2e807a0800000000000000
+      internalID: -6410624733532672496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 22, y: 26}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 25}
+        - {x: 0, y: 5}
+        - {x: 0, y: 5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eefd00b3074706f0800000000000000
+      internalID: -718527534378123549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 22, y: -26}
+        - {x: 0, y: -5}
+        - {x: 0, y: -5}
+        - {x: -22, y: -26}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd45d0a88e0cb990800000000000000
+      internalID: -7368998910308299304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -5, y: 0}
+        - {x: -5, y: 0}
+        - {x: -26, y: 22}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -25, y: -21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc59d883fc5cc4d0800000000000000
+      internalID: -3113011041377100621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 26, y: 22}
+        - {x: 5, y: 0}
+        - {x: 5, y: 0}
+        - {x: 25, y: -21}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6073503a211b4ff70800000000000000
+      internalID: 9220189030736803590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: 22}
+        - {x: 24, y: 32}
+        - {x: -24, y: 32}
+        - {x: -21, y: 22}
+        - {x: -11, y: 2}
+        - {x: 0, y: -21}
+        - {x: 11, y: 2}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b5101a5debf15f0800000000000000
+      internalID: -783697985400644758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 21, y: -22}
+        - {x: 11, y: -1}
+        - {x: 0, y: 21}
+        - {x: -11, y: -2}
+        - {x: -20, y: -21}
+        - {x: -24, y: -32}
+        - {x: 24, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3935bc1ddc2cb78f0800000000000000
+      internalID: -541625140924165229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1, y: -10}
+        - {x: 21, y: 0}
+        - {x: -2, y: 11}
+        - {x: -23, y: 21}
+        - {x: -32, y: 24}
+        - {x: -32, y: -24}
+        - {x: -22, y: -21}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081e19eef788777a0800000000000000
+      internalID: -6379480264102256256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 24}
+        - {x: 20, y: 19}
+        - {x: -19, y: 0}
+        - {x: -19, y: 0}
+        - {x: 22, y: -21}
+        - {x: 32, y: -24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41733fd3b719d63f0800000000000000
+      internalID: -905907991525247212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 0, y: 28}
+        - {x: 8, y: 16}
+        - {x: 16, y: 3}
+        - {x: 24, y: 16}
+        - {x: 29, y: 25}
+        - {x: 32, y: 32}
+        - {x: -32, y: 32}
+        - {x: -29, y: 24}
+        - {x: -24, y: 15}
+        - {x: -16, y: 3}
+        - {x: -8, y: 15}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38f22b2fe53c4680800000000000000
+      internalID: -8769575073060030402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 29, y: -25}
+        - {x: 16, y: -3}
+        - {x: 0, y: -29}
+        - {x: -16, y: -3}
+        - {x: -30, y: -25}
+        - {x: -32, y: -32}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c0400690f001510800000000000000
+      internalID: 1517729607363857532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -16}
+        - {x: -29, y: 0}
+        - {x: -3, y: 16}
+        - {x: -26, y: 31}
+        - {x: -32, y: 32}
+        - {x: -32, y: -32}
+        - {x: -25, y: -30}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fc1d8d542d010943b90e0fcafd98cab
+      internalID: 1655933485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndigoDamage_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 32, y: 32}
+        - {x: 26, y: 30}
+        - {x: 15, y: 23}
+        - {x: 3, y: 16}
+        - {x: 16, y: 8}
+        - {x: 29, y: 0}
+        - {x: 17, y: -8}
+        - {x: 3, y: -16}
+        - {x: 18, y: -25}
+        - {x: 26, y: -30}
+        - {x: 32, y: -32}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06df254d53e76da41b6500e31d437751
+      internalID: -1338166607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4acb8d568574c7f4c9d7d279f8783bca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      IndigoDamage_0: -6042226371930367346
+      IndigoDamage_1: -55732142674543341
+      IndigoDamage_10: -6379480264102256256
+      IndigoDamage_11: -905907991525247212
+      IndigoDamage_12: -8769575073060030402
+      IndigoDamage_13: 1517729607363857532
+      IndigoDamage_14: 1655933485
+      IndigoDamage_15: -1338166607
+      IndigoDamage_2: -9111056005850288090
+      IndigoDamage_3: -6410624733532672496
+      IndigoDamage_4: -718527534378123549
+      IndigoDamage_5: -7368998910308299304
+      IndigoDamage_6: -3113011041377100621
+      IndigoDamage_7: 9220189030736803590
+      IndigoDamage_8: -783697985400644758
+      IndigoDamage_9: -541625140924165229
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
